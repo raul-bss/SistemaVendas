@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+    <title>Sistema de Vendas - Registrar Venda</title>
+    <link rel="stylesheet" href="/css/pontodevendaCSS.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body class="tela-venda">
+    <div class="container-venda">
+
+        <div class="painel-formulario">
+            <button class="botao-voltar" id="voltarMenu">
+                <span>Voltar</span>
+            </button>
+            
+            <form id="formularioVenda">
+                <div class="grupo-campo">
+                    <label class="rotulo-campo">CLIENTE</label>
+                    <input type="text" id="nomeCliente" class="campo-entrada" placeholder="Nome do cliente">
+                </div>
+
+                <div class="grupo-campo">
+                    <label class="rotulo-campo">ENDEREÇO</label>
+                    <input type="text" id="enderecoCliente" class="campo-entrada" placeholder="Endereço do cliente">
+                </div>
+
+                <div class="grupo-campo">
+                    <label class="rotulo-campo">VALOR ENTREGA</label>
+                    <input type="number" id="valorEntrega" class="campo-entrada" placeholder="0.00" step="0.01">
+                </div>
+
+                <div class="grupo-campo">
+                    <label class="rotulo-campo">PAGAMENTO</label>
+                    <select id="formaPagamento" class="campo-entrada">
+                        <option value="PIX">PIX</option>
+                        <option value="Dinheiro">Dinheiro</option>
+                        <option value="Cartao">Cartao</option>
+                        <option value="Debito">Debito</option>
+                    </select>
+                </div>
+
+                <div class="secao-total">
+                    <div class="texto-total">TOTAL:</div>
+                    <div class="valor-total" id="valorTotal">0.0</div>
+                </div>
+
+                <button type="button" class="botao-finalizar" id="finalizarVenda">
+                    Finalizar
+                </button>
+            </form>
+        </div>
+
+ 
+        <div class="painel-produtos">
+            <div class="secao-configuracao">
+                <div class="titulo-configuracao">Configuração</div>
+                <div class="opcoes-configuracao">
+                    <label class="opcao-radio">
+                        <input type="radio" name="tipoVenda" value="balcao" checked id="radioBalcao" class="radios">
+                        <span>Venda Balcão</span>
+                    </label>
+                    <label class="opcao-radio">
+                        <input type="radio" name="tipoVenda" value="entrega" id="radioEntrega" class="radios">
+                        <span>Entrega</span>
+                    </label>
+                </div>
+            </div>
+
+
+            <div class="area-produtos">
+                
+                <div class="tabela-wrapper-pequena">
+                    <table class="tabela-produtos-venda" id="tabelaProdutosVenda">
+                        <thead>
+                            <tr>
+                                <th>Nome</th>
+                                <th>Preço</th>
+                                <th>Descricao</th>
+                                <th>Categoria</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody id="corpoProdutosVenda">
+
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+
+            <div class="resumo-produtos">
+                <div class="cabecalho-resumo">
+                    <h3>Produtos Selecionados</h3>
+                    <button class="botao-limpar" id="limparCarrinho">🗑️</button>
+                </div>
+                <div class="tabela-wrapper-pequena">
+                    <table class="tabela-carrinho" id="tabelaCarrinho">
+                        <thead>
+                            <tr>
+                                <th>Nome</th>
+                                <th>Preço</th>
+                                <th>Descricao</th>
+                                <th>Categoria</th>
+                            </tr>
+                        </thead>
+                        <tbody id="corpoCarrinho">
+
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+
+    <script src="/js/scriptPontoDeVenda.js"></script>
+</body>
+
+</html>

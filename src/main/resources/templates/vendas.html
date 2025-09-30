@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualizar Vendas</title>
+    <link rel="stylesheet" href="/css/vendasCSS.css">
+</head>
+
+<body>
+    <div class="container-venda">
+        <div class="painel-formulario">
+            
+            <button class="botao-voltar" onclick="history.back()">Voltar</button>
+            <h2>Vendas Realizadas</h2>
+
+            <div class="tabela-wrapper-pequena">
+                <table class="tabela-produtos-venda">
+                    <thead>
+                        <tr>
+                            <th>Cliente</th>
+                            <th>Endereço</th>
+                            <th>Data</th>
+                            <th>Valor Entrega</th>
+                            <th>Forma de Pagamento</th>
+                            <th>Valor Total</th>
+                        </tr>
+                    </thead>
+                    <tbody id="corpoVendas">
+                       
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="/js/scriptVendas.js"></script>    
+</body>
+
+</html>

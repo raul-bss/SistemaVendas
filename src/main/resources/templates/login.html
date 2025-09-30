@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+    <title>Sistema de Vendas - Login</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+    <link rel="stylesheet" href="/css/style.css"/>
+    
+</head>
+
+<body>
+    <div class="container-login">
+        <div class="caixa-login">
+            <h1>Sistema de Vendas</h1>
+            <form id="formularioLogin" action="/login" method="post">
+                <div class="grupo-entrada">
+                    <label for="nomeUsuario">Usuário:</label>
+                    <input type="text" id="nomeUsuario" name="login" required>
+                </div>
+                <div class="grupo-entrada">
+                    <label for="senhaUsuario">Senha:</label>
+                    <input type="password" id="senhaUsuario" name="senha" required>
+                </div>
+                <button type="submit" class="botao-login">Entrar</button>
+                <div id="mensagem-erro" class="mensagem-erro" style="display: none;">
+                    Usuário ou senha incorretos!
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="/js/scriptLogin.js"></script>
+</body>
+
+</html>

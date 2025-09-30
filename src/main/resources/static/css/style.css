@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #8B4513 0%, #A0522D 50%, #CD853F 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.botao-menu:disabled {
+    background-color: #ccc; 
+    color: #666;          
+    cursor: not-allowed;   
+    opacity: 0.7;         
+}
+
+.container-login {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+}
+
+.caixa-login {
+    background: rgba(245, 245, 220, 0.95);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+.caixa-login h1 {
+    color: #5D4037;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.grupo-entrada {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.grupo-entrada label {
+    display: block;
+    margin-bottom: 5px;
+    color: #5D4037;
+    font-weight: 500;
+}
+
+.grupo-entrada input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #8B4513;
+    border-radius: 8px;
+    font-size: 16px;
+    background: white;
+    color: #5D4037;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.grupo-entrada input:focus {
+    outline: none;
+    border-color: #D2691E;
+    box-shadow: 0 0 0 3px rgba(210, 105, 30, 0.2);
+}
+
+.botao-login {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+    color: #F5F5DC;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.botao-login:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(139, 69, 19, 0.3);
+}
+
+
+.mensagem-erro {
+    color: #D32F2F;
+    margin-top: 15px;
+    padding: 10px;
+    background: rgba(244, 67, 54, 0.1);
+    border-radius: 8px;
+    border: 1px solid #D32F2F;
+}
+
+.container-menu {
+    width: 100%;
+    max-width: 500px;
+    padding: 20px;
+}
+
+.caixa-menu {
+    background: rgba(245, 245, 220, 0.95);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+.caixa-menu h1 {
+    color: #5D4037;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.opcoes-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.botao-menu {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 15px 20px;
+    background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+    color: #F5F5DC;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: left;
+}
+
+.botao-menu:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(139, 69, 19, 0.3);
+    background: linear-gradient(135deg, #A0522D, #CD853F);
+}
+
+.botao-menu .icone {
+    margin-right: 15px;
+    font-size: 20px;
+}
+
+.botao-sair {
+    background: linear-gradient(135deg, #D2691E 0%, #B8860B 100%) !important;
+    margin-top: 10px;
+}
+
+.botao-sair:hover {
+    background: linear-gradient(135deg, #FF8C00 0%, #DAA520 100%) !important;
+}
+
+@media (max-width: 480px) {
+    .caixa-login,
+    .caixa-menu {
+        padding: 30px 20px;
+    }
+    
+    .botao-menu {
+        padding: 12px 15px;
+        font-size: 14px;
+    }
+    
+    .botao-menu .icone {
+        margin-right: 10px;
+        font-size: 18px;
+    }
+}

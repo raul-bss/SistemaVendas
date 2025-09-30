@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+    <title>Sistema de Vendas - Menu</title>
+    <link rel="stylesheet" href="/css/style.css"/>
+</head>
+
+<body th:attr="data-tipo-conta=${tipoConta}">
+    <div class="container-menu">
+        <div class="caixa-menu">
+            <h1>Menu Principal</h1>
+            <div class="opcoes-menu">
+                <button class="botao-menu" id="registrarVenda">
+                    <span class="icone">📊</span>
+                    Registrar Venda
+                </button>
+                <button class="botao-menu" id="verProdutos">
+                    <span class="icone">📦</span>
+                    Ver Produtos
+                </button>
+                <button class="botao-menu" id="verVendas">
+                    <span class="icone">📈</span>
+                    Ver Vendas
+                </button>
+                <button class="botao-menu botao-sair" id="sair">
+                    <span class="icone">🚪</span>
+                    Sair
+                </button>
+            </div>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="/js/scriptMenu.js"></script>
+</body>
+
+</html>
